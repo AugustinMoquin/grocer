@@ -1,0 +1,13 @@
+/bin/
+/server
+/server.exe
+*.db
+*.db-journal
+*.out
+node_modules/
+web/dist/
+.env
+.claude/
+.idea/
+.vscode/
+.DS_Store
