@@ -1,5 +1,7 @@
 # grocer
 
+[![CI](https://github.com/AugustinMoquin/grocer/actions/workflows/ci.yml/badge.svg)](https://github.com/AugustinMoquin/grocer/actions/workflows/ci.yml)
+
 A shareable grocery list — no accounts. Create a list, get a 6-character room
 code, and anyone with the code edits the same list. Changes sync by polling, so
 a couple can shop off the same list from two phones.
